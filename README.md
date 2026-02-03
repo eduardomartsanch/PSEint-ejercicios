@@ -1,0 +1,2 @@
+# PSEint-ejercicios
+Ejercicios básicos
